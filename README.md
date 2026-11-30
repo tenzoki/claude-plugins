@@ -24,7 +24,7 @@ Add the marketplace and install a plugin — two commands, done.
 | Plugin | Description |
 |--------|-------------|
 | [**fusion**](https://github.com/tenzoki/fusion) | AI agent orchestration framework with 14 specialized agents, compliance guard, churn detection, and live monitoring. |
-| [**flight**](https://github.com/tenzoki/flight) | Lightweight AI work companion for non-technical users — single agent, document analysis, well-styled outputs, RFP writing and review, open-task tracking in `flight-workbench/memos/`. A flightweight cousin of fusion. |
+| [**flight**](https://github.com/tenzoki/flight) | Lightweight AI work companion for non-technical users — single agent, document analysis, well-styled outputs, RFP writing and review, audio, notes and office files to text, open-task tracking in `flight-workbench/memos/`. A flightweight cousin of fusion. |
 | [**stilwerk**](https://github.com/tenzoki/stilwerk) | Style analysis, authorship attribution, and text transformation. Combines quantitative stylometry with AI-assisted qualitative analysis. |
 | [**scout**](https://github.com/tenzoki/scout) | Deep web research that returns a cited, cross-verified report. Zero-setup breadth core, optional browser-use depth layer and SearXNG search backend, usable as the `scout:scout` sub-agent from other agents. |
 | [**verlag**](https://github.com/tenzoki/verlag) | Publishing pipeline for Markdown manuscripts: DIN A4 PDF, website article, LinkedIn teaser, KDP paperback with CMYK cover and KDP ebook from one YAML file. Skills in German. |
@@ -35,7 +35,7 @@ Add the marketplace and install a plugin — two commands, done.
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview) v2.0.12 or higher
 - Node.js 18+ (for fusion's TypeScript hooks)
 - Python 3.10+ (for stilwerk's CLI tools, fusion's monitor)
-- Flight needs neither — it runs on Claude Code alone (Python only if you ask it to produce `.pptx` / `.xlsx` / `.docx`).
+- Flight needs neither — it runs on Claude Code alone (Python only if you ask it to produce `.pptx` / `.xlsx` / `.docx`; a local Whisper install only if you ask it to transcribe audio).
 - Verlag needs pandoc, xelatex (BasicTeX), librsvg, ghostscript, poppler, epubcheck and Python 3 with PyYAML, Pillow and pikepdf; it checks them before every build and names the install command for anything missing.
 - Scout's breadth core needs only Claude Code. Its optional depth layer needs `uv`/`uvx` and your own `ANTHROPIC_API_KEY`; its optional SearXNG backend needs Docker.
 
