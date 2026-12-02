@@ -147,6 +147,28 @@
         "claude-code",
         "skills"
       ]
+    },
+    {
+      "name": "lmtutor",
+      "description": "Create and update lmtutor knowledge bases from your sources. Two skills: /lmtutor:create-kb writes a new kb/ folder, /lmtutor:update-kb changes an existing one while keeping learner progress intact. Every result is gated by a bundled, self-contained validator that mirrors lmtutor check -strict at lmtutor commit 4b9a2cc; lmtutor itself is optional and is used as a cross-check when it is on PATH. Needs python3 (3.8 or later).",
+      "source": {
+        "source": "github",
+        "repo": "tenzoki/lmtutor-skill"
+      },
+      "version": "0.1.0",
+      "author": {
+        "name": "Kai / qantr GmbH"
+      },
+      "license": "MIT",
+      "repository": "https://github.com/tenzoki/lmtutor-skill",
+      "category": "learning",
+      "keywords": [
+        "lmtutor",
+        "knowledge-base",
+        "learning",
+        "quiz",
+        "flashcards"
+      ]
     }
   ]
 }
